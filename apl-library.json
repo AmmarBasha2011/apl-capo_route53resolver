@@ -1,0 +1,20 @@
+{
+  "name": "capo_route53resolver",
+  "package": "capo-route53resolver",
+  "version": "1.0.0",
+  "title": "مكتبة capo_route53resolver — مكتبة capo_route53resolver للغة APL للغة APL",
+  "description": "مكتبة capo_route53resolver للغة APL. كلمات عربية للغة APL تلف حزمة capo_route53resolver.",
+  "entry": "capo_route53resolver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "capo-route53resolver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "capo_route53resolver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-capo_route53resolver"
+}
