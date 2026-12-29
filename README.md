@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة capo_route53resolver للغة APL
 
 مكتبة capo_route53resolver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `capo_route53resolver`.
